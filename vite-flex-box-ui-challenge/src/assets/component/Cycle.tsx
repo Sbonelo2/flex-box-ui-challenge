@@ -10,22 +10,15 @@ export default function Cycle() {
           width: "20vh",
           backgroundColor: "blue",
           borderRadius: "50%",
-            //   alignContent:"start"
-          display:"inline-block"
+          //   alignContent:"start"
+          display: "inline-block",
+          // align-items:"end",
+          alignItems: "end",
+          justifyContent: "space-between",
         }}
       ></div>
 
-      <div
-        // className="cycle"
-        // style={{
-        //   height: "40vh",
-        //   width: "20vh",
-        //   backgroundColor: "blue",
-        //   borderRadius: "50%",
-        //     alignItems: "end",
-        // //    
-        // }}
-      ></div>
+      <div></div>
     </div>
   );
 }

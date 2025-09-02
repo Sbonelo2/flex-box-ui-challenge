@@ -54,7 +54,8 @@ main {
 #root {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  
 }
 /* 
 .firthCycle{
@@ -78,3 +79,27 @@ width: 50%;
 
 
 } */
+ .row{
+  display: flex;
+  background-color: yellow;
+  height: 20vh;
+  width: 20%;
+  display: inline-block;
+
+ }
+ .raw{
+ display: flex;
+  background-color: blue;
+  height: 30vh;
+  width: 40%;
+  display: inline-block;
+ }
+ .res{
+
+ }
+ .pa{
+
+ }
+ .cycle{
+ border-radius: 50%;
+ }
